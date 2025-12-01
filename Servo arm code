@@ -1,0 +1,28 @@
+#include<Servo.h>
+Servo servoA;
+Servo servoB;
+
+void setup() {
+ servoA.attach(8);
+ servoB.attach(9);
+ 
+}
+
+void loop() {
+  
+  servoA.write(0);
+  servoB.write(0);
+  delay(100);
+  servoA.write(20);
+  servoB.write(20);
+  delay(100);
+  servoA.write(40);
+  servoB.write(40);
+  delay(100);
+  servoA.write(60);
+  servoB.write(60);
+  delay(100);
+  servoA.write(80);
+  servoB.write(80);
+  delay(100);
+}
